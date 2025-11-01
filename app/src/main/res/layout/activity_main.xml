@@ -7,7 +7,7 @@
 
     <Button
         android:id="@+id/showDialogBtn"
-        android:text="نمایش جدول بزرگ"
+        android:text="نماش دیالوگ"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content" />
 </LinearLayout>
